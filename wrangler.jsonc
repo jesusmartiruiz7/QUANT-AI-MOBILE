@@ -2,6 +2,17 @@
   "name": "quant-ai-mobile",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
-  "triggers": { "crons": ["*/15 * * * *"] },
-  "observability": { "enabled": true }
+  "triggers": {
+    "crons": ["*/15 * * * *"]
+  },
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "quant-ai-db",
+      "database_id": "74f9c769-2463-49f5-a8d6-e20ea3b08005"
+    }
+  ]
 }
